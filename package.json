@@ -1,0 +1,37 @@
+{
+  "name": "@pullbase/cli",
+  "version": "0.1.0",
+  "description": "Official command-line interface for PullBase \u2014 the decentralized AI model hub.",
+  "type": "module",
+  "bin": {
+    "pullbase": "./bin/pullbase.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/pullbase.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "pullbase",
+    "ai",
+    "models",
+    "ipfs",
+    "web3"
+  ],
+  "license": "MIT",
+  "author": "PullBase Team <dev@pullbase.net>",
+  "homepage": "https://pullbase.net",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pullbase-dev/pullbase-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pullbase-dev/pullbase-cli/issues"
+  }
+}
